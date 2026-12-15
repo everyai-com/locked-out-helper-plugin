@@ -1,0 +1,14 @@
+{
+  "name": "locked-out-helper",
+  "description": "Locked Out Helper: Locked out? Know what to do.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "locked-out-helper",
+      "source": "./",
+      "description": "Locked out? Know what to do: lockout options, estimate locksmith cost, locksmith scam check, rekey or replace, spare key plan, draft locksmith call script."
+    }
+  ]
+}

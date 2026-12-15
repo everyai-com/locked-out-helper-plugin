@@ -1,0 +1,32 @@
+{
+  "name": "locked-out-helper",
+  "version": "1.0.0",
+  "description": "Locked out? Know what to do: lockout options, estimate locksmith cost, locksmith scam check, rekey or replace, spare key plan, draft locksmith call script.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://lock-out.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/locked-out-helper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "call",
+    "check",
+    "cost",
+    "draft",
+    "estimate",
+    "lockout",
+    "locksmith",
+    "options",
+    "plan",
+    "rekey",
+    "replace",
+    "scam",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "Locked Out Helper",
+  "documentationUrl": "https://lock-out.magicteams.ai/",
+  "supportUrl": "https://lock-out.magicteams.ai/support",
+  "privacyPolicyUrl": "https://lock-out.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://lock-out.magicteams.ai/terms"
+}

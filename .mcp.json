@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "locked-out-helper": {
+      "type": "http",
+      "url": "https://lock-out.magicteams.ai/mcp"
+    }
+  }
+}
